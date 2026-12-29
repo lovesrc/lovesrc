@@ -1,4 +1,4 @@
-# Love
+# About
 
 `Development` · `Design` · `Technology`
 
