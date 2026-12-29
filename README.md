@@ -2,7 +2,7 @@
 
 `Development` · `Design` · `Technology`
 
-Interested in C++, graphic design, Linux and system optimization.
+
 
 Focused on performance, digital privacy and lightweight software, with an emphasis on simplicity and user control.
 
