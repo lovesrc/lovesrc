@@ -1,16 +1,21 @@
-## Hi there 👋
+# Love
 
-<!--
-**L0VE-git/L0VE-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Development` · `Design` · `Technology`
 
-Here are some ideas to get you started:
+Interested in C++, graphic design, Linux and system optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focused on performance, digital privacy and lightweight software, with an emphasis on simplicity and user control.
+
+---
+
+### Interests
+
+- C++ development
+- Linux & system optimization
+- Graphic design
+- Privacy & open-source software
+- Cryptocurrency
+
+---
+
+Currently working on small independent projects.
