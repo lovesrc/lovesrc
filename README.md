@@ -11,7 +11,7 @@ Focused on performance, digital privacy and lightweight software, with an emphas
 
 ### Interests
 
-- C++ development
+- Learning C++ development
 - Linux & system optimization
 - Graphic design
 - Privacy & open-source software
