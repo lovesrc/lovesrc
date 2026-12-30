@@ -15,7 +15,7 @@ Focused on performance, digital privacy and lightweight software, with an emphas
 - Linux & system optimization
 - Graphic design
 - Privacy & open-source software
-- Cryptocurrency
+
 
 ---
 
